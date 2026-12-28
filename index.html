@@ -1,28 +1,28 @@
 <!doctype html>
 <html lang="ru"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="icon" href="icon.png"><link rel="stylesheet" href="style.css?v=2">
-<title>Ловец — отслеживание объявлений на Android</title>
-<meta name="description" content="Сохрани поиск с Авито. Ловец проверит новые объявления в фоне и покажет, как менялась цена.">
+<link rel="icon" href="icon.png"><link rel="stylesheet" href="style.css?v=3">
+<title>Поиск объявлений на Авито — автоматический мониторинг и уведомления</title>
+<meta name="description" content="Отслеживай новые объявления на Авито по своим фильтрам. Независимое приложение для Android сообщит о снижении цены и снятии брони.">
 </head><body>
 <header>
-<a class="brand" href="./"><img src="icon.png" alt="">Ловец</a>
+<a class="brand" href="./"><img src="icon.png" alt="">Поиск объявлений</a>
 <div class="contacts">
-<a class="support" href="mailto:teosdev@yandex.ru" aria-label="Написать нам"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="4"/><path d="m3 6 9 7 9-7"/></svg><span>Написать<span class="us"> нам</span></span></a>
-<a class="donate" href="https://pay.cloudtips.ru/p/100a7c33" target="_blank" rel="noopener noreferrer" title="Открыть CloudTips в новой вкладке"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 20C-5 9 5-1 12 7c7-8 17 2 0 13z"/></svg>Поддержать</a>
+<a class="support" href="mailto:teosdev@yandex.ru" aria-label="Написать нам" title="Написать нам"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="4"/><path d="m3 6 9 7 9-7"/></svg><span>Написать<span class="us"> нам</span></span></a>
+<a class="donate" href="https://pay.cloudtips.ru/p/100a7c33" target="_blank" rel="noopener noreferrer" aria-label="Поддержать" title="Поддержать через CloudTips в новой вкладке"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 20C-5 9 5-1 12 7c7-8 17 2 0 13z"/></svg><span>Поддержать</span></a>
 </div>
 </header>
 <main class="hero">
 <section class="copy">
 <div class="android"><svg width="22" height="18" viewBox="0 0 24 18" fill="#009d5a"><path d="M1 16a11 11 0 0 1 22 0Z"/><path d="M7 7 4 2m13 5 3-5" stroke="#009d5a" stroke-linecap="round" stroke-width="1.7"/><g fill="white"><circle cx="7" cy="11" r="1.2"/><circle cx="17" cy="11" r="1.2"/></g></svg>Для Android 13+</div>
-<h1>Лови новые<br><em>объявления</em></h1>
-<p>Сохрани поиск с Авито. Ловец проверит его в&nbsp;фоне, сообщит о новых предложениях и&nbsp;покажет, как менялась цена.</p>
+<h1>Поиск <em>объявлений</em> на&nbsp;Авито</h1>
+<p>Сохрани поиск один раз. Приложение сообщит о&nbsp;новых предложениях, снижении цены и&nbsp;снятии брони.</p>
 <button class="primary" id="guide">Как это работает <span aria-hidden="true">↗</span></button>
 </section>
 <section class="gallery" aria-label="Примеры экранов приложения">
 <div class="scene">
 <div class="rings"><i></i><i></i><i></i></div>
-<div class="phone"><img id="screen" src="01-search.png" alt="Активный поиск горного велосипеда"></div>
+<div class="phone"><img id="screen" src="01-search.png?v=3" alt="Активный поиск горного велосипеда"></div>
 <div class="alert" aria-hidden="true">
 <svg viewBox="0 0 64 64" width="52" height="52" fill="none" stroke="#008fd9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><rect width="64" height="64" rx="16" fill="#e7f7ff" stroke="none"/><circle cx="17" cy="40" r="10"/><circle cx="47" cy="40" r="10"/><path d="m17 40 10-16h15L31 40H17m14 0-7-21m-5 0h9m19 21-7-24h7"/></svg>
 <div>Горный велосипед<b>21 400 ₽ <small>↓ 3 100 ₽</small></b></div></div>
@@ -30,9 +30,9 @@
 <div class="tabs" role="group" aria-label="Выбери экран"><button aria-pressed="true">Поиск</button><button aria-pressed="false">Лента</button><button aria-pressed="false">Цены</button></div>
 </section>
 </main>
-<footer><span>«Ловец» — независимое приложение, не связано с Авито.</span><a href="privacy.html">Конфиденциальность</a><a href="terms.html">Условия использования</a></footer>
-<dialog aria-labelledby="how"><button id="close" aria-label="Закрыть">×</button><h2 id="how">Как работает Ловец</h2>
-<ol><li><b>Добавь поиск</b>Настрой фильтры на Авито и вставь ссылку в Ловец. Можно также выбрать «Поделиться» или открыть сайт внутри приложения.</li>
+<footer><span>«Поиск объявлений» — независимое приложение, не связано с Авито.</span><a href="privacy.html">Конфиденциальность</a><a href="terms.html">Условия использования</a></footer>
+<dialog aria-labelledby="how"><button id="close" aria-label="Закрыть">×</button><h2 id="how">Как работает поиск</h2>
+<ol><li><b>Добавь поиск</b>Настрой фильтры на Авито и вставь ссылку в приложение. Можно также выбрать «Поделиться» или открыть сайт внутри приложения.</li>
 <li><b>Запусти проверку</b>Выбери интервал и нажми кнопку запуска. Разреши уведомления, если хочешь узнавать о новых объявлениях в фоне.</li>
 <li><b>Сравни цены</b>Открой объявление в ленте, чтобы увидеть историю цены с первой проверки. Добавь интересные варианты в избранное.</li></ol>
 <p>На странице показаны примеры. Android может задерживать проверки. Авито может ограничить доступ. Включай автопроверку, только если это разрешено <a href="https://www.avito.ru/legal/rules/terms-of-use">правилами площадки</a>.</p></dialog>
@@ -47,7 +47,7 @@ const tabs=document.querySelectorAll('.tabs button'), screenImage=document.query
 const screens=[['01-search','Активный поиск горного велосипеда'],['02-feed','Лента объявлений с изменениями цен'],['03-prices','История цены велосипеда']];
 tabs.forEach((tab,i)=>tab.onclick=()=>{
  tabs.forEach(b=>b.setAttribute('aria-pressed',String(tab===b)));
- screenImage.src=screens[i][0]+'.png';
+ screenImage.src=screens[i][0]+'.png?v=3';
  screenImage.alt=screens[i][1];
  document.querySelector('.alert').hidden=i!==0;
 });
