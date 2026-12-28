@@ -1,11 +1,19 @@
 const vkclean = location.pathname.endsWith('/vkclean.html');
-function openSupport() {
+const service = {origin:'https://teos-feedback.nikyl0777.workers.dev'};
+function openSupport(section, issue, version, sections) {
   TeosFeedback.open({
     product: vkclean ? 'vkclean' : 'lovec',
     platform: vkclean ? 'Extension' : 'Web',
     title: vkclean ? 'Чистый ВК · Поддержка' : undefined,
     address: 'teosdev@yandex.ru',
-    origin:'https://teos-feedback.nikyl0777.workers.dev'
+    ...service,
+    ...(sections ? {
+      section, sections, version,
+      topics: {
+        ...(issue ? {[issue]:'Ошибка'} : {}),
+        'Вопрос':'Вопрос', 'Ошибка':'Ошибка', 'Есть идея':'Предложение', 'Другое':'Другое'
+      }
+    } : {})
   });
 }
 if (window.TeosFeedback) {
@@ -13,5 +21,5 @@ if (window.TeosFeedback) {
     event.preventDefault();
     openSupport();
   };
-  if (vkclean) openSupport();
+  if (vkclean && !window.openVkReport?.({...service, details:openSupport})) openSupport();
 }

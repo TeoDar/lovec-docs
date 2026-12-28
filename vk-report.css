@@ -1,0 +1,38 @@
+.vk-report {
+  width:min(420px,calc(100vw - 24px)); max-width:none; max-height:calc(100dvh - 24px);
+  margin:auto; padding:24px; border:0; border-radius:22px; background:white;
+  box-shadow:0 20px 70px #00366430; color:#142d40; font:15px/1.4 "Segoe UI",Arial,sans-serif;
+  scrollbar-width:thin; overscroll-behavior:contain;
+}
+.vk-report,.vk-report *{box-sizing:border-box}
+.vk-report::backdrop{background:#102e50a3}
+.vk-report [hidden],.vk-report p:empty{display:none!important}
+.vk-report .vk-title{display:flex;justify-content:space-between;font-size:14px;color:#0665cf;font-weight:650}
+.vk-report .vk-title span{color:#5c7189;font-weight:400}
+.vk-report h1{font-size:25px;line-height:1.2;letter-spacing:-.6px;margin:6px 0 18px}
+.vk-report form,.vk-report fieldset{margin:0;display:grid;gap:12px}
+.vk-report fieldset{padding:0;border:0;gap:6px;min-width:0}
+.vk-report label{display:block;font-size:14px;font-weight:600;cursor:pointer}
+.vk-report fieldset label{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid #dfe8ef;border-radius:12px;font-size:15px;font-weight:500}
+.vk-report fieldset label:hover{background:#f5f9ff}
+.vk-report fieldset label:has(:checked){background:#e8f3ff;border-color:#2278de;color:#0557b2}
+.vk-report input{accent-color:#0665cf;width:17px;height:17px;margin:0}
+.vk-report button,.vk-report select{display:block;width:100%;font:inherit;cursor:pointer;color:inherit}
+.vk-report select{padding:9px 10px;border:1px solid #dfe8ef;background:white;border-radius:10px;margin-top:5px;font-weight:400}
+.vk-report .vk-preview{background:#f1f6fc;border-radius:12px;padding:10px 12px;font-size:14px;font-weight:600}
+.vk-report p{margin:0;font-size:13px;color:#4b6178}
+.vk-report .vk-status{color:#962b31}
+.vk-report button{border:0;background:transparent;color:#0665cf;padding:3px;font-weight:600;font-size:14px}
+.vk-report .vk-send,.vk-report .vk-done button{padding:12px;border-radius:12px;background:#0665cf;color:white;font-size:16px}
+.vk-report .vk-send:enabled:hover,.vk-report .vk-done button:hover{background:#0756b2}
+.vk-report :disabled{cursor:default;opacity:.65}
+.vk-report :focus-visible{outline:3px solid #4796ec;outline-offset:2px}
+.vk-report .vk-fallback{text-align:center}
+.vk-report .vk-fallback a{display:block;color:#0665cf;font-size:14px;text-decoration:underline}
+.vk-report .vk-done p{font-size:16px;margin-bottom:16px}
+@media (max-width:380px),(max-height:680px){
+  .vk-report{padding:16px}
+  .vk-report h1{font-size:22px;margin-bottom:10px}
+  .vk-report form{gap:9px}
+  .vk-report fieldset label{padding:7px 10px}
+}
