@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ru"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="icon" href="icon.png"><link rel="stylesheet" href="style.css?v=3">
+<link rel="icon" href="icon.png"><link rel="stylesheet" href="style.css?v=4">
 <title>Поиск объявлений на Авито — автоматический мониторинг и уведомления</title>
 <meta name="description" content="Отслеживай новые объявления на Авито по своим фильтрам. Независимое приложение для Android сообщит о снижении цены и снятии брони.">
 </head><body>
@@ -12,12 +12,14 @@
 <a class="donate" href="https://pay.cloudtips.ru/p/100a7c33" target="_blank" rel="noopener noreferrer" aria-label="Поддержать" title="Поддержать через CloudTips в новой вкладке"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 20C-5 9 5-1 12 7c7-8 17 2 0 13z"/></svg><span>Поддержать</span></a>
 </div>
 </header>
-<main class="hero">
+<main>
+<div class="hero">
 <section class="copy">
 <div class="android"><svg width="22" height="18" viewBox="0 0 24 18" fill="#009d5a"><path d="M1 16a11 11 0 0 1 22 0Z"/><path d="M7 7 4 2m13 5 3-5" stroke="#009d5a" stroke-linecap="round" stroke-width="1.7"/><g fill="white"><circle cx="7" cy="11" r="1.2"/><circle cx="17" cy="11" r="1.2"/></g></svg>Для Android 13+</div>
 <h1>Поиск <em>объявлений</em> на&nbsp;Авито</h1>
 <p>Сохрани поиск один раз. Приложение сообщит о&nbsp;новых предложениях, снижении цены и&nbsp;снятии брони.</p>
-<button class="primary" id="guide">Как это работает <span aria-hidden="true">↗</span></button>
+<div class="actions"><button class="primary" id="guide">Как это работает <span aria-hidden="true">↗</span></button>
+<a href="#pro">PRO за 299 ₽ ↓</a></div>
 </section>
 <section class="gallery" aria-label="Примеры экранов приложения">
 <div class="scene">
@@ -29,8 +31,36 @@
 </div>
 <div class="tabs" role="group" aria-label="Выбери экран"><button aria-pressed="true">Поиск</button><button aria-pressed="false">Лента</button><button aria-pressed="false">Цены</button></div>
 </section>
+</div>
+<section class="plans" id="pro" aria-labelledby="plans-title">
+<h2 id="plans-title">Сколько поисков тебе нужно?</h2>
+<p>История цен, избранное и уведомления доступны в обеих версиях для Android.</p>
+<div class="tiers">
+<section><h3>Базовая версия</h3><strong>Бесплатно</strong>
+<ul><li>Один активный поиск</li><li>Интервал от 30 минут</li></ul></section>
+<section class="paid"><h3>Поиск объявлений PRO</h3><strong>299&nbsp;₽</strong> <span>один раз, навсегда</span>
+<ul><li>До 10 активных поисков</li><li>Интервал от 1 минуты</li><li>Быстрый режим на 5 минут</li></ul>
+<a href="#purchase">Как получить PRO ↓</a></section>
+</div>
+<p>Приложение проверяет поиски по очереди. Между запросами проходит минимум минута. Android может задерживать проверки.</p>
+</section>
+<section class="purchase" id="purchase" aria-labelledby="purchase-title">
+<div><h2 id="purchase-title">Как получить PRO</h2>
+<p>В версии 0.6.0 можно попробовать PRO на 24 часа без карты. Когда пробный период закончится, деньги не спишутся. Останется один активный поиск, история сохранится.</p>
+<p>Покупка станет доступна после подключения ЮKassa. Кнопка «Поддержать» предназначена для добровольных переводов и не открывает PRO.</p></div>
+<ol>
+<li><b>Открой настройки приложения</b>Выбери «Поиск объявлений PRO», затем «Купить за 299 ₽».</li>
+<li><b>Оплати в браузере</b>Заверши разовый платёж через ЮKassa и вернись в приложение. Подписки и автопродления нет.</li>
+<li><b>Сохрани код</b>PRO включится на телефоне после подтверждения платежа. Открой «QR и код восстановления» и сохрани копию отдельно от телефона.</li>
+</ol>
+</section>
+<div class="help">
+<p><b>Деньги списались, а PRO не включился?</b> Нажми «Проверить оплату» в разделе PRO. Повторно платить не нужно.</p>
+<p>По вопросам покупки и возврата пиши на <a href="mailto:teosdev@yandex.ru">teosdev@yandex.ru</a>.</p>
+<a href="terms.html">Условия покупки и восстановления</a> · <a href="requisites.html">Реквизиты продавца</a>
+</div>
 </main>
-<footer><span>«Поиск объявлений» — независимое приложение, не связано с Авито.</span><a href="privacy.html">Конфиденциальность</a><a href="terms.html">Условия использования</a></footer>
+<footer><span>«Поиск объявлений» — независимое приложение, не связано с Авито.</span><a href="privacy.html">Конфиденциальность</a><a href="terms.html">Условия использования</a><a href="requisites.html">Реквизиты</a></footer>
 <dialog aria-labelledby="how"><button id="close" aria-label="Закрыть">×</button><h2 id="how">Как работает поиск</h2>
 <ol><li><b>Добавь поиск</b>Настрой фильтры на Авито и вставь ссылку в приложение. Можно также выбрать «Поделиться» или открыть сайт внутри приложения.</li>
 <li><b>Запусти проверку</b>Выбери интервал и нажми кнопку запуска. Разреши уведомления, если хочешь узнавать о новых объявлениях в фоне.</li>
